@@ -2,7 +2,7 @@ extends Control
 
 
 var current_major: int = 3
-var current_minor: int = 5
+var current_minor: int = 7
 var current_patch: int = 0
 
 var new_major: int = current_major
@@ -129,6 +129,7 @@ func _on_singletons_ready() -> void:
 	main_panel.visible = false
 	window.size = Vector2i(1280, 720)
 	window.move_to_center()
+	
 	SingletonManager.TagIt.show_splash()
 	
 	await get_tree().create_timer(0.5).timeout

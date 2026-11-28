@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=3 uid="uid://bri5lrp7n8qv7"]
+[gd_scene format=3 uid="uid://bri5lrp7n8qv7"]
 
 [ext_resource type="Texture2D" uid="uid://4737mtooelqb" path="res://textures/app_logo.png" id="1_fitok"]
-[ext_resource type="Script" path="res://launcher_script.gd" id="1_k2llx"]
+[ext_resource type="Script" uid="uid://chux8oc8upp8q" path="res://launcher_script.gd" id="1_k2llx"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kywuw"]
 content_margin_left = 18.0
@@ -23,7 +23,7 @@ corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
-[node name="Launcher" type="Control"]
+[node name="Launcher" type="Control" unique_id=1761092250]
 custom_minimum_size = Vector2(680, 290)
 layout_mode = 3
 anchors_preset = 15
@@ -33,7 +33,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_k2llx")
 
-[node name="MainPanel" type="PanelContainer" parent="."]
+[node name="MainPanel" type="PanelContainer" parent="." unique_id=107136537]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -42,98 +42,98 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_kywuw")
 
-[node name="MainContainer" type="HBoxContainer" parent="MainPanel"]
+[node name="MainContainer" type="HBoxContainer" parent="MainPanel" unique_id=66696575]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="TagItLogo" type="TextureRect" parent="MainPanel/MainContainer"]
+[node name="TagItLogo" type="TextureRect" parent="MainPanel/MainContainer" unique_id=1477402469]
 layout_mode = 2
 texture = ExtResource("1_fitok")
 stretch_mode = 5
 
-[node name="DataContainer" type="VBoxContainer" parent="MainPanel/MainContainer"]
+[node name="DataContainer" type="VBoxContainer" parent="MainPanel/MainContainer" unique_id=1162347983]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
-[node name="TitleLbl" type="Label" parent="MainPanel/MainContainer/DataContainer"]
+[node name="TitleLbl" type="Label" parent="MainPanel/MainContainer/DataContainer" unique_id=309292571]
 layout_mode = 2
 size_flags_vertical = 6
 theme_override_font_sizes/font_size = 50
 text = "TagIt"
 horizontal_alignment = 1
 
-[node name="MarginContainer" type="MarginContainer" parent="MainPanel/MainContainer/DataContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="MainPanel/MainContainer/DataContainer" unique_id=488457709]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/margin_bottom = 10
 
-[node name="InfoContainer" type="VBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer"]
+[node name="InfoContainer" type="VBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer" unique_id=2139186269]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 10
 alignment = 2
 
-[node name="UpdateAvailableLbl" type="Label" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer"]
+[node name="UpdateAvailableLbl" type="Label" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer" unique_id=688558553]
 layout_mode = 2
 text = "An update is available."
 horizontal_alignment = 1
 
-[node name="ButtonContainer" type="HBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer"]
+[node name="ButtonContainer" type="HBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer" unique_id=2542680]
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="UpdateBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer"]
+[node name="UpdateBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer" unique_id=885213088]
 custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Update"
 
-[node name="SkipBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer"]
+[node name="SkipBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer" unique_id=1086249176]
 custom_minimum_size = Vector2(120, 38)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Skip Update"
 
-[node name="IgnoreBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer"]
+[node name="IgnoreBtn" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/ButtonContainer" unique_id=2109369963]
 custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Disable Updates"
 
-[node name="PathContainer" type="HBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer"]
+[node name="PathContainer" type="HBoxContainer" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer" unique_id=1284185116]
 layout_mode = 2
 
-[node name="ContinueButton" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/PathContainer"]
+[node name="ContinueButton" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/PathContainer" unique_id=974861515]
 custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Remind me later"
 
-[node name="ExitButton" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/PathContainer"]
+[node name="ExitButton" type="Button" parent="MainPanel/MainContainer/DataContainer/MarginContainer/InfoContainer/PathContainer" unique_id=1767333018]
 custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Exit"
 
-[node name="PanelContainer" type="PanelContainer" parent="MainPanel/MainContainer/DataContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="MainPanel/MainContainer/DataContainer" unique_id=16518089]
 custom_minimum_size = Vector2(0, 10)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_k5rix")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MainPanel/MainContainer/DataContainer/PanelContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MainPanel/MainContainer/DataContainer/PanelContainer" unique_id=878265987]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="StatusLabel" type="Label" parent="MainPanel/MainContainer/DataContainer/PanelContainer/VBoxContainer"]
+[node name="StatusLabel" type="Label" parent="MainPanel/MainContainer/DataContainer/PanelContainer/VBoxContainer" unique_id=729074736]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.853, 1, 1)
 horizontal_alignment = 1
 vertical_alignment = 1
 text_overrun_behavior = 3
 
-[node name="DownloadProgress" type="ProgressBar" parent="MainPanel/MainContainer/DataContainer/PanelContainer/VBoxContainer"]
+[node name="DownloadProgress" type="ProgressBar" parent="MainPanel/MainContainer/DataContainer/PanelContainer/VBoxContainer" unique_id=908844395]
 custom_minimum_size = Vector2(0, 10)
 layout_mode = 2
 size_flags_vertical = 1
@@ -142,4 +142,4 @@ max_value = 1.0
 step = 1.0
 show_percentage = false
 
-[node name="UpdateRequester" type="HTTPRequest" parent="."]
+[node name="UpdateRequester" type="HTTPRequest" parent="." unique_id=1296830708]
